@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunday Riley - Landing</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <div class="brand">Beauty</div>
+        <nav class="nav">
+          <a href="#home">Home</a>
+          <a href="#benefits">Benefits</a>
+          <a href="#best">Best Selling</a>
+          <a href="#about">About</a>
+          <a href="#testimonials">Testimonials</a>
+        </nav>
+        <div class="actions">
+          <button class="icon-button" aria-label="Search">&#128269;</button>
+          <button class="icon-button" aria-label="Cart">&#128722;</button>
+          <button class="icon-button" aria-label="Account">&#128100;</button>
+        </div>
+      </header>
+
+      <main>
+        <section id="home" class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Glow daily</p>
+            <h1>sunday riley</h1>
+            <p class="hero-text">
+              Formulated with goji berry, lemon balm, and vitamin C to revive dull
+              skin. Concentrated botanical oils help restore clarity.
+            </p>
+            <div class="hero-actions">
+              <button class="primary">Buy Now</button>
+              <button class="ghost">View Routine</button>
+            </div>
+            <div class="meta">
+              <span>Trusted by 350,000+ clients since 2008</span>
+              <span class="rating">4.6 rating</span>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="orb"></div>
+            <div class="bottle">
+              <div class="bottle-cap"></div>
+              <div class="bottle-body">
+                <div class="label">Daily Revive Concentrate</div>
+              </div>
+            </div>
+            <div class="note note-left">Hero image clearly identifies category</div>
+            <div class="note note-right">Use consistent tones to evoke beauty feel</div>
+          </div>
+        </section>
+
+        <section id="benefits" class="benefits">
+          <h2>Our Benefits</h2>
+          <div class="benefit-grid">
+            <div class="benefit-card">
+              <h3>Best Quality</h3>
+              <p>Every bottle is blended with lab-tested extracts.</p>
+            </div>
+            <div class="benefit-card">
+              <h3>Free Shipping</h3>
+              <p>Orders ship free and arrive in 3-5 business days.</p>
+            </div>
+            <div class="benefit-card">
+              <h3>Warranty</h3>
+              <p>Love it or we will make it right within 30 days.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="best" class="best">
+          <h2>Best Selling</h2>
+          <div class="product-grid">
+            <article class="product">
+              <div class="product-image"></div>
+              <h3>Good Genes</h3>
+              <p>Brightening lactic acid treatment.</p>
+              <button class="primary">Buy Now | $39.99</button>
+            </article>
+            <article class="product">
+              <div class="product-image alt"></div>
+              <h3>Flash Fix Kit</h3>
+              <p>Mini routine for instant glow.</p>
+              <button class="primary">Buy Now | $39.99</button>
+            </article>
+            <article class="product">
+              <div class="product-image dark"></div>
+              <h3>Ceramic Slip</h3>
+              <p>Cleanser with visible smooth results.</p>
+              <button class="primary">Buy Now | $39.99</button>
+            </article>
+          </div>
+        </section>
+
+        <section id="about" class="about">
+          <div class="about-media">
+            <div class="about-image"></div>
+          </div>
+          <div class="about-copy">
+            <h2>About Us</h2>
+            <p>
+              Juice is a blend of natural oils and plant actives designed to
+              restore balance. We focus on ingredients that deliver visible
+              results, without complicated routines.
+            </p>
+            <button class="ghost">Read More</button>
+          </div>
+        </section>
+
+        <section id="testimonials" class="testimonials">
+          <h2>Testimonials</h2>
+          <div class="testimonial-grid">
+            <div class="testimonial">
+              <div class="stars">★★★★★</div>
+              <p>My skin looks brighter after a week. The glow is real.</p>
+              <span>Seriyu Hapsley</span>
+            </div>
+            <div class="testimonial">
+              <div class="stars">★★★★★</div>
+              <p>Gentle texture, quick absorption, and it smells clean.</p>
+              <span>Julus Meko</span>
+            </div>
+            <div class="testimonial">
+              <div class="stars">★★★★★</div>
+              <p>Finally a routine that fits my busy mornings.</p>
+              <span>Britto Evan</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="newsletter">
+          <div class="newsletter-card">
+            <div class="newsletter-image"></div>
+            <div class="newsletter-copy">
+              <h2>Subscribe Newsletter</h2>
+              <p>Enter your email below for daily updates.</p>
+              <form class="newsletter-form">
+                <input type="email" name="email" placeholder="Enter your email" required />
+                <button class="primary" type="submit">Get Start</button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-brand">Sunday Riley</div>
+        <p>Skin care crafted with care.</p>
+        <div class="footer-links">
+          <span>Instagram</span>
+          <span>Twitter</span>
+          <span>Facebook</span>
+        </div>
+      </footer>
+    </div>
+
+    <div class="toast" id="toast" aria-live="polite"></div>
+
+    <script type="module" src="build/main.js"></script>
+  </body>
+</html>

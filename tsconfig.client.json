@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "module": "ES2020",
+    "rootDir": "public",
+    "outDir": "public/build",
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["public/main.ts"]
+}
